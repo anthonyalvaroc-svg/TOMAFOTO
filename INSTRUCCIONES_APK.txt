@@ -1,0 +1,28 @@
+======================================================================
+REPORTES SITE MP v18.2 — PROYECTO ANDROID NATIVO + PWA OFFLINE
+======================================================================
+
+NOTA IMPORTANTE SOBRE EL ENTORNO:
+Este servidor en la nube no dispone del compilador Android SDK / Gradle
+instalado para firmar un binario .apk compilado directamente aquí. Por
+ello, este paquete incluye el proyecto Android nativo completo y listo
+para compilar el APK instalable en 1 paso sin modificar una sola línea
+de código:
+
+OPCIÓN 1: COMPILACIÓN EN LA NUBE EN 1 CLIC (SIN INSTALAR NADA EN TU PC)
+1. Sube la carpeta 'android_project' a un repositorio nuevo en GitHub.
+2. Ve a la pestaña "Actions" en GitHub y ejecuta "Compilar APK Reportes Site MP".
+3. En ~2 minutos podrás descargar el archivo 'app-debug.apk' listo para
+   instalar en cualquier celular Android.
+
+OPCIÓN 2: COMPILACIÓN LOCAL CON ANDROID STUDIO
+1. Abre Android Studio -> "Open" -> selecciona la carpeta 'android_project'.
+2. Espera a que Gradle sincronice automáticamente.
+3. En el menú superior ve a: Build -> Build Bundle(s) / APK(s) -> Build APK(s).
+4. Instala el archivo 'app-debug.apk' generado en tu teléfono Android.
+
+OPCIÓN 3: INSTALACIÓN DIRECTA COMO APP NATIVA (TWA / PWA)
+La carpeta 'web_pwa' contiene todos los archivos listos (incluyendo icon.png
+y no_aplica.png generados) para desplegarse en Netlify/Vercel/GitHub Pages
+y generar el APK instantáneo desde PWABuilder.com.
+======================================================================
